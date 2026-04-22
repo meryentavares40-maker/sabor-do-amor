@@ -3,78 +3,155 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sabor do amor</title>
+    <title>Restaurante Sabor do Amor</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>Restarante  Sabor  do  amor </h1>
-    <nav>
-        <ul class="menu">
-            <li><a href="#">Início</a></li>
-            <li><a href="#cardapio">Cardápio</a></li>
-            <li><a href="#contato">Contato</a></li>
-        </ul>
-    </nav>
-</header>
+    <header id="header">
+        <h1>Restaurante Sabor do Amor</h1>
 
-<!-- HERO -->
-<section class="hero">
-    <div class="overlay">
-        <h2>Uma experiência gastronômica única</h2>
-        <p>Sabores que você nunca esquece</p>
-        <button>Reserve sua mesa</button>
-    </div>
-</section>
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#galeria">Vinhos</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<!-- CARDÁPIO -->
-<section id="cardapio" class="cardapio">
-    <h2>Nosso Cardápio</h2>
+    <main>
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <div class="overlay">
+                <h2>Uma experiência gastronômica única</h2>
+                <p>Sabores marcantes, ambiente acolhedor e pratos preparados para surpreender.</p>
+                <a href="#contato" class="botao">Faça sua reserva</a>
+            </div>
+        </section>
 
-    <div class="grid">
+        <!-- CARDÁPIO -->
+        <section id="cardapio" class="cardapio">
+            <div class="container">
+                <h2>especiais da casa</h2>
+                <p>Selecionamos pratos especiais para transformar cada refeição em um momento inesquecível.</p>
 
-        <div class="card">
-            <h3>🍔 Hambúrguer Artesanal</h3>
-            <p>Pão brioche, carne premium, queijo e molho especial</p>
-            <span>R$ 25,00</span>
-        </div>
+                <div class="grid-pratos">
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80" alt="Hambúrguer artesanal">
+                        <h3>Hambúrguer Artesanal</h3>
+                        <p>Pão brioche, carne suculenta, queijo especial e molho da casa.</p>
+                        <span>R$ 25,00</span>
+                    </article>
 
-        <div class="card">
-            <h3>🍕 Pizza Especial</h3>
-            <p>Mussarela, tomate, manjericão fresco</p>
-            <span>R$ 40,00</span>
-        </div>
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" alt="Pizza especial">
+                        <h3>Pizza Especial</h3>
+                        <p>Massa crocante, molho artesanal e ingredientes selecionados.</p>
+                        <span>R$ 40,00</span>
+                    </article>
 
-        <div class="card">
-            <h3>🍝 Massa Italiana</h3>
-            <p>Molho artesanal com toque do chef</p>
-            <span>R$ 35,00</span>
-        </div>
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=900&q=80" alt="Prato executivo">
+                        <h3>Prato Executivo</h3>
+                        <p>Refeição completa, saborosa e preparada com muito cuidado.</p>
+                        <span>R$ 30,00</span>
+                    </article>
 
-    </div>
-</section>
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=80" alt="Massa artesanal">
+                        <h3>Massa Artesanal</h3>
+                        <p>Molho especial, temperos frescos e apresentação impecável.</p>
+                        <span>R$ 34,00</span>
+                    </article>
 
-<!-- DEPOIMENTOS -->
-<section class="depoimentos">
-    <h2>O que dizem nossos clientes</h2>
-    <p>"Simplesmente incrível!" ⭐⭐⭐⭐⭐</p>
-    <p>"Melhor comida da cidade!" ⭐⭐⭐⭐⭐</p>
-</section>
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Prato com carne grelhada">
+                        <h3>costela suina</h3>
+                        <p>Corte selecionado acompanhado de guarnições especiais.</p>
+                        <span>R$ 48,00</span>
+                    </article>
 
-<!-- CONTATO -->
-<section id="contato" class="contato">
-    <h2>Contato</h2>
-    <p> </p>📍conjunto santa veridiana
-    <p>📞 (11) 99999-9999</p>
-</section>
+                    <article class="item">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80" alt="Sobremesa especial">
+                        <h3>farfalle ao molho pesto</h3>
+                        <p>O toque final perfeito para completar sua experiência.</p>
+                        <span>R$ 18,00</span>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-<!-- WHATSAPP -->
-<a href="https://wa.me/5599999999999?text=Olá,%20quero%20fazer%20um%20pedido!" class="whatsapp">💬</a>
+        <!-- GALERIA -->
+        <section id="galeria" class="galeria">
+            <div class="container">
+                <h2>Nosso Espaço</h2>
+                <p>Um ambiente pensado para receber você com conforto, charme e boa gastronomia.</p>
 
-<footer>
-    <p>© 2026 Sabor do amor </p>
-</footer>
+                <div class="grid-imagens">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Interior do restaurante">
+                    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Mesa posta no restaurante">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Ambiente acolhedor do restaurante">
+                </div>
+            </div>
+        </section>
+
+        <!-- DEPOIMENTOS -->
+        <section id="depoimentos" class="depoimentos">
+            <div class="container">
+                <h2>O que nossos clientes dizem</h2>
+
+                <div class="grid-depoimentos">
+                    <article class="depoimento">
+                        <p>"Comida incrível, atendimento impecável e um ambiente muito agradável."</p>
+                        <h3>Ana Paula</h3>
+                    </article>
+
+                    <article class="depoimento">
+                        <p>"Um dos melhores lugares para jantar com a família. Voltarei mais vezes."</p>
+                        <h3>Rafael Souza</h3>
+                    </article>
+
+                    <article class="depoimento">
+                        <p>"Os pratos são saborosos e a experiência é realmente especial."</p>
+                        <h3>Mariana Lima</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <p>📍 Conjunto Santa Veridiana</p>
+                <p>📞 (21) 97882-1589</p>
+                <p>🕒 Aberto todos os dias, das 11h às 23h</p>
+
+                <a href="https://wa.me/5521978821589" class="botao" target="_blank">Fale conosco no WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <a href="https://wa.me/5521978821589" class="whatsapp" target="_blank">💬</a>
+
+    <footer>
+        <p>© 2026 Restaurante Sabor do Amor - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        window.addEventListener("scroll", function () {
+            const header = document.getElementById("header");
+
+            if (window.scrollY > 50) {
+                header.classList.add("rolando");
+            } else {
+                header.classList.remove("rolando");
+            }
+        });
+    </script>
 
 </body>
 </html>
